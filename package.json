@@ -1,0 +1,25 @@
+{
+  "name": "xlayer-counterparty-profiler",
+  "version": "1.0.0",
+  "description": "Behavioral Counterparty Profiler for X Layer — analyzes on-chain trading behavior to build persistent wallet profiles, detect smart money clusters, and rate counterparty threat levels. Built for the Agentic Wallet Competition.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": ["xlayer", "profiler", "counterparty", "behavioral", "smart-money", "wallet-analysis", "onchainos"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.1.5",
+    "dotenv": "^16.4.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
